@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#121722"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f0b90b"/>
+      <stop offset="100%" stop-color="#f8ca33"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="400" rx="16" fill="url(#bg)" stroke="#263147" stroke-width="1.5"/>
+
+  <text x="36" y="42" fill="#f0b90b" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">AnomaPay ShieldPay — Client-Side WASM Privacy Architecture (BNB Chain)</text>
+  <text x="36" y="64" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="12">Powered by @anomaorg/anoma-app-sdk v2.0.1 (Rust/WASM ARM Bindings) · BSC Mainnet (56) &amp; Testnet (97)</text>
+
+  <!-- Column 1: Inputs -->
+  <rect x="36" y="92" width="230" height="122" rx="10" fill="#182030" stroke="#f0b90b" stroke-opacity="0.45"/>
+  <text x="52" y="118" fill="#f1f5f9" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">1. Inputs (Web UI / CLI)</text>
+  <text x="52" y="140" fill="#cbd5e1" font-family="monospace" font-size="11">• Payroll / Bounty CSV</text>
+  <text x="52" y="158" fill="#cbd5e1" font-family="monospace" font-size="11">• 135-byte Pay Addresses</text>
+  <text x="52" y="176" fill="#cbd5e1" font-family="monospace" font-size="11">• USDC / USDT / WBNB</text>
+  <text x="52" y="194" fill="#cbd5e1" font-family="monospace" font-size="11">• AI Agent Invoice URLs</text>
+
+  <rect x="36" y="236" width="230" height="128" rx="10" fill="#182030" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="52" y="262" fill="#f1f5f9" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">Vault Keyring (Local)</text>
+  <text x="52" y="284" fill="#cbd5e1" font-family="monospace" font-size="11">• HKDF / Random Keyring</text>
+  <text x="52" y="302" fill="#cbd5e1" font-family="monospace" font-size="11">• Authority (secp256k1)</text>
+  <text x="52" y="320" fill="#cbd5e1" font-family="monospace" font-size="11">• Nullifier Key (nk)</text>
+  <text x="52" y="338" fill="#cbd5e1" font-family="monospace" font-size="11">• AES-GCM Encrypted Backup</text>
+
+  <!-- Column 2: WASM Engine -->
+  <rect x="330" y="92" width="300" height="272" rx="12" fill="#121c26" stroke="#10b981" stroke-width="1.5"/>
+  <text x="348" y="120" fill="#34d399" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700">2. AnomaPay Rust/WASM Engine</text>
+  <text x="348" y="140" fill="#94a3b8" font-family="monospace" font-size="11">@anomaorg/anoma-app-sdk v2.0.1</text>
+
+  <rect x="348" y="156" width="264" height="36" rx="6" fill="#182635" stroke="#263147"/>
+  <text x="360" y="179" fill="#e2e8f0" font-family="monospace" font-size="11">isValidPayAddress() · CRC32</text>
+
+  <rect x="348" y="202" width="264" height="36" rx="6" fill="#182635" stroke="#263147"/>
+  <text x="360" y="225" fill="#e2e8f0" font-family="monospace" font-size="11">selectTransferResources() + Change</text>
+
+  <rect x="348" y="248" width="264" height="36" rx="6" fill="#182635" stroke="#263147"/>
+  <text x="360" y="271" fill="#e2e8f0" font-family="monospace" font-size="11">ParametersDraftResolver + Payload</text>
+
+  <rect x="348" y="294" width="264" height="52" rx="6" fill="#142d26" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="360" y="316" fill="#a7f3d0" font-family="monospace" font-size="11">ActionTree Root + Nullifiers</text>
+  <text x="360" y="334" fill="#a7f3d0" font-family="monospace" font-size="11">+ Commitments + secp256k1 Sig</text>
+
+  <!-- Column 3: Outputs -->
+  <rect x="694" y="92" width="230" height="122" rx="10" fill="#182030" stroke="#10b981" stroke-opacity="0.55"/>
+  <text x="710" y="118" fill="#34d399" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">3. Shielded Outputs</text>
+  <text x="710" y="140" fill="#cbd5e1" font-family="monospace" font-size="11">• Opaque Nullifiers (in)</text>
+  <text x="710" y="158" fill="#cbd5e1" font-family="monospace" font-size="11">• Commitments (out+change)</text>
+  <text x="710" y="176" fill="#cbd5e1" font-family="monospace" font-size="11">• Backend Parameters JSON</text>
+  <text x="710" y="194" fill="#cbd5e1" font-family="monospace" font-size="11">• Audit Receipt (.json)</text>
+
+  <rect x="694" y="236" width="230" height="128" rx="10" fill="#182030" stroke="#f43f5e" stroke-opacity="0.45"/>
+  <text x="710" y="262" fill="#fda4af" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">4. On-Chain Privacy X-Ray</text>
+  <text x="710" y="284" fill="#cbd5e1" font-family="monospace" font-size="11">• BscScan ERC-20 Leaks vs.</text>
+  <text x="710" y="302" fill="#cbd5e1" font-family="monospace" font-size="11">  AnomaPay Shielded Action</text>
+  <text x="710" y="320" fill="#a7f3d0" font-family="monospace" font-size="11">• 4/5 Signals Hidden</text>
+  <text x="710" y="338" fill="#cbd5e1" font-family="monospace" font-size="11">• Exportable Audit (.md)</text>
+
+  <!-- Arrows -->
+  <line x1="266" y1="152" x2="324" y2="152" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="266" y1="300" x2="324" y2="300" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="630" y1="152" x2="688" y2="152" stroke="#10b981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <line x1="630" y1="300" x2="688" y2="300" stroke="#10b981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+</svg>
