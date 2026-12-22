@@ -15,7 +15,7 @@
 - [x] Full Vitest suite (`npm test` — 16/16 passing)
 - [x] Clean Vite production bundle (`npm run build`)
 - [x] Honest Sandbox Simulation Mode disclosure banner & README documentation
-- [x] Architecture SVG (`docs/architecture.svg`), 90s Video Pitch Script (`docs/DEMO_SCRIPT.md`), MIT License
+- [x] Architecture SVG (`docs/architecture.svg`), 90s Video Pitch Script (`docs/DEMO_SCRIPT.md`), **77s 720p Pitch Video (`docs/anomapay-shieldpay-demo.mp4`, visually verified)**, MIT License
 
 ---
 
