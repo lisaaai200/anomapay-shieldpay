@@ -8,6 +8,12 @@ Built for the **BNB Privacy Hackathon — AnomaPay Track ("Onchain Privacy Made 
 
 ![AnomaPay ShieldPay Architecture](./docs/architecture.svg)
 
+## Live Demo & Pitch Video
+
+- Live web app (GitHub Pages): https://lisaaai200.github.io/anomapay-shieldpay/
+- 77s pitch video: https://github.com/lisaaai200/anomapay-shieldpay/releases/download/v0.1.0/anomapay-shieldpay-demo.mp4
+- Source: https://github.com/lisaaai200/anomapay-shieldpay
+
 ## The Problem
 
 Paying contributors, bounty hunters, or autonomous AI agents on BNB Smart Chain with standard ERC-20 transfers (`transfer` / `disperseToken`) permanently exposes sensitive financial data on BscScan:
